@@ -6,5 +6,5 @@
  */
 
 export const APP_VERSION = '0.3.0'
-export const APP_NAME = 'JoWk - Term.ooo Clone'
+export const APP_NAME = 'Termo Jurídico - Jogo de Palavras para Advogados'
 export const BUILD_DATE = '2025-12-01'
